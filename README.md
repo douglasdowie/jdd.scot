@@ -2,8 +2,7 @@
 
 [![Main](https://github.com/douglasdowie/jdd.scot/actions/workflows/main.yml/badge.svg)](https://github.com/douglasdowie/jdd.scot/actions/workflows/main.yml)
 
-This is my wee bit of the internet (the domain being my initials). The website conforms to web standards and has an
-underlying semantic structure. There is also metadata for search and sharing.
+This is my wee bit of the internet (the domain being my initials). It serves as my online profile.
 
 ## Setup
 
@@ -17,7 +16,7 @@ npm install
 
 ### Build
 
-After that, you build the website with the following command. This will output the result to the *_site* directory.
+You build the website with the following command (it outputs to the *_site* directory).
 
 ```bash
 npm run build
@@ -25,7 +24,7 @@ npm run build
 
 ### Lint
 
-Lint the website's CSS using [Stylelint](https://stylelint.io) (there is also a command for auto-fixing issues).
+Lint the website's CSS using [Stylelint](https://stylelint.io) (or autofix issues).
 
 ```bash
 npm run lint
