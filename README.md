@@ -2,9 +2,8 @@
 
 [![Main](https://github.com/douglasdowie/jdd.scot/actions/workflows/main.yml/badge.svg)](https://github.com/douglasdowie/jdd.scot/actions/workflows/main.yml)
 
-[This website is my wee bit of the internet](https://jdd.scot) (the domain being my initials). Its design is based around a command-line 
-interface that also uses my initials. The website conforms to web standards and has an underlying semantic structure. 
-There is also metadata for search, sharing, and more.
+[This website is my wee bit of the internet](https://jdd.scot) (the domain being my initials). The website conforms to 
+web standards and has an underlying semantic structure. There is also metadata for search, sharing, and more.
 
 ## Community
 
