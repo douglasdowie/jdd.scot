@@ -2,20 +2,12 @@
 
 [![Main](https://github.com/douglasdowie/jdd.scot/actions/workflows/main.yml/badge.svg)](https://github.com/douglasdowie/jdd.scot/actions/workflows/main.yml)
 
-[This website is my wee bit of the internet](https://jdd.scot) (the domain being my initials). The website conforms to 
-web standards and has an underlying semantic structure. There is also metadata for search, sharing, and more.
-
-## Community
-
-I handcrafted the website using [Eleventy](https://www.11ty.dev). Go check it out! I have an 
-[author page in the community](https://www.11ty.dev/authors/douglasdowie/). Also, you can find me on
-[the leaderboard](https://www.speedlify.dev/site/jdd-scot/), which tracks my progress over time (and is a bit of fun).
-
-The website also aligns with the [IndieWeb](https://indieweb.org).
+This is my wee bit of the internet (the domain being my initials). The website conforms to web standards and has an
+underlying semantic structure. There is also metadata for search and sharing.
 
 ## Setup
 
-First, install the project's dependencies.
+First, install the website's dependencies.
 
 ```bash
 npm install
@@ -25,8 +17,7 @@ npm install
 
 ### Build
 
-After that, you build the website with the following command. This will output the result to the *_site* directory 
-(not versioned in Git).
+After that, you build the website with the following command. This will output the result to the *_site* directory.
 
 ```bash
 npm run build
