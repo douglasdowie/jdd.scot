@@ -1,7 +1,7 @@
 {% extends 'base.njk' %}
 
 {% block canonical %}
-        <link href="{{ jdd.website }}" rel="canonical">
+    <link href="{{ jdd.website }}" rel="canonical">
 {%- endblock %}
 
 {% block link -%}
@@ -9,7 +9,7 @@
 {%- endblock -%}
 
 {% block robots %}
-        <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow">
 {%- endblock %}
 
 {% block meta %}
@@ -21,50 +21,50 @@
 {%- endblock -%}
 
 {% block content %}
-            <article id="about">
-                <h2>About</h2>
-                <p>
-                    Hello! I'm Douglas, a Software Engineer based in Scotland. This is my wee bit of the internet. After
-                    leading my team (Nessie) to modernise all our data products, I am back building things. This website
-                    started as a way to reconnect after three and a half years as an Engineering Manager but is now part
-                    of working out what comes next.
-                </p>
-            </article>
-            <article id="links">
-                <h2>Links</h2>
-                <div>
-                    <figure>
-                        <img alt="GitHub logo" class="link" height="42" src="/images/github.svg" width="42">
-                        <figcaption>
-                            <a href="{{ jdd.me.github }}" rel="me external noopener" target="_blank" >
-                                GitHub
-                            </a>
-                        </figcaption>
-                    </figure>
-                    <figure>
-                        <img alt="Email icon" class="link" height="42" src="/images/envelope.svg" width="42">
-                        <figcaption>
-                            <a href="{{ jdd.email }}" rel="me">
-                                Email
-                            </a>
-                        </figcaption>
-                    </figure>
-                    <figure>
-                        <img alt="LinkedIn logo" class="link" height="42" src="/images/linkedin.svg" width="42">
-                        <figcaption>
-                            <a href="{{ jdd.me.linkedin }}" rel="me external noopener" target="_blank">
-                                LinkedIn
-                            </a>
-                        </figcaption>
-                    </figure>
-                    <figure>
-                        <img alt="ORCID logo" class="link" height="42" src="/images/orcid.svg" width="42">
-                        <figcaption>
-                            <a href="{{ jdd.me.orcid }}" rel="me external noopener" target="_blank">
-                                ORCID
-                            </a>
-                        </figcaption>
-                    </figure>
-                </div>
-            </article>
+      <article id="about">
+        <h2>About</h2>
+        <p>
+          Hello! I'm Douglas, a Software Engineer based in Scotland. This is my wee bit of the internet. After
+          leading my team (Nessie) to modernise all our data products, I am back building things. This website started
+          as a way to reconnect after three and a half years as an Engineering Manager but is now part of working out
+          what comes next.
+        </p>
+      </article>
+      <article id="links">
+        <h2>Links</h2>
+        <div>
+          <figure>
+            <img alt="GitHub logo" class="link" height="42" src="/images/github.svg" width="42">
+            <figcaption>
+              <a href="{{ jdd.me.github }}" rel="me external noopener" target="_blank" >
+                GitHub
+              </a>
+            </figcaption>
+          </figure>
+          <figure>
+            <img alt="Email icon" class="link" height="42" src="/images/envelope.svg" width="42">
+            <figcaption>
+              <a href="{{ jdd.email }}" rel="me">
+                Email
+              </a>
+            </figcaption>
+          </figure>
+          <figure>
+            <img alt="LinkedIn logo" class="link" height="42" src="/images/linkedin.svg" width="42">
+            <figcaption>
+              <a href="{{ jdd.me.linkedin }}" rel="me external noopener" target="_blank">
+                LinkedIn
+              </a>
+            </figcaption>
+          </figure>
+          <figure>
+            <img alt="ORCID logo" class="link" height="42" src="/images/orcid.svg" width="42">
+            <figcaption>
+              <a href="{{ jdd.me.orcid }}" rel="me external noopener" target="_blank">
+                ORCID
+              </a>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
 {%- endblock %}
