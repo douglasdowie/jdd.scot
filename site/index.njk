@@ -1,25 +1,5 @@
 {% extends 'base.njk' %}
 
-{% block canonical %}
-    <link href="{{ jdd.website }}" rel="canonical">
-{%- endblock %}
-
-{% block link -%}
-{% include "link.njk" %}
-{%- endblock -%}
-
-{% block robots %}
-    <meta name="robots" content="index, follow">
-{%- endblock %}
-
-{% block meta %}
-{% include "meta.njk" %}
-{%- endblock -%}
-
-{% block json %}
-{% include "json.njk" %}
-{%- endblock -%}
-
 {% block content %}
       <article id="about">
         <h2>About</h2>
