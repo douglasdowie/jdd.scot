@@ -41,14 +41,6 @@ figure {
     margin: 0 var(--spacing-small);
 }
 
-footer {
-    margin-top: var(--spacing-small);
-}
-
-header {
-    margin-top: var(--spacing-small);
-}
-
 main {
     outline: none;
 }
