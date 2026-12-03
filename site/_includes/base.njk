@@ -7,24 +7,51 @@
     <link href="/css/jdd.css" rel="stylesheet" type="text/css">
     <link href="/images/favicon.svg" rel="icon" type="image/svg+xml">
     <link href="/humans.txt" rel="author" type="text/plain">
-    {%- block canonical -%}
-      {{ canonical | safe }}
-    {%- endblock %}
-    {%- block link -%}
-      {{ link | safe }}
-    {%- endblock %}
+    <link href="{{ jdd.website }}" rel="canonical">
+    {%- for _, link in jdd.me %}
+    <link href="{{ link }}" rel="me">
+    {%- endfor %}
+    <link href="{{ jdd.email }}" rel="me">
     <meta name="author" content="{{ jdd.name }}">
     <meta name="description" content="{{ jdd.description }}">
     <meta name="generator" content="{{ eleventy.generator }}">
-    {%- block robots -%}
-      {{ robots | safe }}
-    {%- endblock %}
-    {%- block meta -%}
-      {{ meta | safe }}
-    {%- endblock %}
-    {%- block json -%}
-      {{ json | safe }}
-    {%- endblock %}
+    <meta name="robots" content="index, follow">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:description" content="{{ jdd.description }}">
+    <meta property="og:image" content="{{ jdd.website }}/images/og.png">
+    <meta property="og:image:alt" content="A terminal '> whois jdd.scot' – a play on asking who I am">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:locale" content="{{ jdd.locale }}">
+    <meta property="og:title" content="{{ jdd.name }} | {{ jdd.title }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ jdd.website }}">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "mainEntity": {
+              "@type": "Person",
+              "alternateName": "{{ jdd.alias }}",
+              "description": "{{ jdd.description }}",
+              "name": "{{ jdd.name }}",
+              "sameAs": [
+                {%- for _, link in jdd.me %}
+                "{{ link | indent(12) }}"{% if not loop.last %},{% endif %}
+                {%- endfor %}
+              ]
+            }
+          },
+          {
+            "@type" : "WebSite",
+            "name" : "{{ jdd.name }}",
+            "url" : "{{ jdd.website }}"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <header>
