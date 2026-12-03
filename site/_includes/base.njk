@@ -8,9 +8,9 @@
     <link href="/images/favicon.svg" rel="icon" type="image/svg+xml">
     <link href="/humans.txt" rel="author" type="text/plain">
     <link href="{{ jdd.website }}" rel="canonical">
-    {%- for _, link in jdd.me %}
+  {%- for _, link in jdd.me %}
     <link href="{{ link }}" rel="me">
-    {%- endfor %}
+  {%- endfor %}
     <link href="{{ jdd.email }}" rel="me">
     <meta name="author" content="{{ jdd.name }}">
     <meta name="description" content="{{ jdd.description }}">
@@ -38,9 +38,9 @@
               "description": "{{ jdd.description }}",
               "name": "{{ jdd.name }}",
               "sameAs": [
-                {%- for _, link in jdd.me %}
+              {%- for _, link in jdd.me %}
                 "{{ link | indent(12) }}"{% if not loop.last %},{% endif %}
-                {%- endfor %}
+              {%- endfor %}
               ]
             }
           },
