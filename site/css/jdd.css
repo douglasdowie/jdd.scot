@@ -11,13 +11,6 @@
 
 a {
     color: var(--colour-primary);
-    font-weight: bold;
-    text-decoration: none;
-}
-
-a:focus-visible, a:hover {
-    outline: none;
-    text-decoration: underline;
 }
 
 article > p {
