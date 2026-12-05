@@ -12,6 +12,15 @@ First, install the website's dependencies.
 npm install
 ```
 
+## Audit
+
+Audit various important aspects of the website (these use external services):
+
+* [Carbon footprint](https://www.websitecarbon.com/website/jdd-scot/)
+* [HTML validity](https://validator.w3.org/nu/?doc=https%3A%2F%2Fjdd.scot%2F)
+* [Privacy](https://themarkup.org/blacklight?url=jdd.scot)
+* [Security](https://developer.mozilla.org/en-US/observatory/analyze?host=jdd.scot)
+
 ## Scripts
 
 ### Build
