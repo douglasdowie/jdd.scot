@@ -23,7 +23,7 @@
     <meta property="og:image:alt" content="A terminal '> whois jdd.scot' – a play on asking who I am">
     <meta property="og:image:height" content="630">
     <meta property="og:image:width" content="1200">
-    <meta property="og:locale" content="{{ jdd.locale }}">
+    <meta property="og:locale" content="{{ jdd.locale | replace("-", "_") }}">
     <meta property="og:title" content="{{ jdd.name }} | {{ jdd.title }}">
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ jdd.website }}">
