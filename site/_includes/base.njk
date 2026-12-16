@@ -55,6 +55,9 @@
     </script>
   </head>
   <body>
+    <span aria-hidden="true">/</span>
+    <a href="#main" title="Skip back to main content">There...</a>
+    <span aria-hidden="true">/</span>
     <header id="header">
       <h1>
         <a class="h-card" href="{{ jdd.website }}" rel="home">{{ jdd.name }}</a>
@@ -69,7 +72,9 @@
     <footer id="footer">
       <p>&copy;&nbsp;Copyright {{ jdd.name | replace(". ", ".&nbsp;") | safe }}</p>
       <p>(alongside <a href="/humans.txt" rel="author">humans.txt</a>)</p>
-      <a href="#main" title="Skip back to main content">... and back again</a>
+      <span aria-hidden="true">\</span>
+      <a href="#main" title="Skip back to main content">...and back again</a>
+      <span aria-hidden="true">\</span>
     </footer>
   </body>
 </html>
